@@ -1,4 +1,4 @@
-# AchieveX Backend
+# AchieveX 
 
 Production-grade backend for **AchieveX**, a goal/manifestation tracking platform with deadlines, reminders, proof submission, social interactions, and real-time notifications.
 
